@@ -200,6 +200,7 @@ $comboBuilder.Items.AddRange(@(
     "ryan.appleton@stmonicatrust.org.uk",
     "jacob.ashby@stmonicatrust.org.uk",
     "mike.grunshaw@stmonicatrust.org.uk",
+    "Jerrelle.Mcsweeney@stmonicatrust.org.uk",
     "james.talbot@stmonicatrust.org.uk"
 ))
 $form.Controls.Add($comboBuilder)
